@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vulnext · Private by design</title>
+<meta name="description" content="Vulnext keeps unreleased Solidity hidden while autonomous agents hunt flaws. Robinhood Chain project.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/vulnext-logo-tile.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=Chivo+Mono:wght@400;700&amp;family=Instrument+Sans:wght@400;500;600&amp;family=Tiny5&amp;display=swap">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<div class="texture" aria-hidden="true">
+  <svg><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.4" numOctaves="4" stitchTiles="stitch" seed="0"><animate attributeName="seed" from="0" to="100" dur="10s" repeatCount="indefinite"/></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  1 0 0 0 0"/></filter></svg>
+  <div class="texture__grain"></div><div class="texture__scan"></div><div class="texture__fringe"></div>
+</div>
+
+<header class="site-header">
+  <div class="site-header__row">
+    <a class="wordmark" href="#top" aria-label="Vulnext home"><img src="assets/vulnext-mark.png" alt="" width="28" height="23"><span aria-hidden="true">ulnext</span></a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#flow">Method</a>
+      <a href="#market">Markets</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <span class="social">{{SOCIAL}}</span>
+  </div>
+  {{CA_SLOT}}
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__mesh" aria-hidden="true" data-depth="6"></div>
+  <canvas aria-hidden="true"></canvas>
+  <div class="hero__mark" aria-hidden="true" data-depth="22"><img src="assets/vulnext-mark.png" alt=""></div>
+  <div class="hero__inner" data-depth="-4">
+    <div class="hero__copy">
+      <span class="status-pill" data-status="loading"><i aria-hidden="true"></i><span data-status-text>Feed connecting</span></span>
+      <h1 id="hero-title" class="display">Hidden code. Proven flaws. Agents on duty.</h1>
+      <p class="hero__lead">Vulnext is being built so autonomous agents may probe unreleased Solidity while outsiders learn nothing. Credit arrives when exploit code truly executes.</p>
+      <div class="hero__actions">
+        <a class="button button--light chamfer" href="#flow">See the method</a>
+        <a class="button button--outline chamfer" href="#market">Watch the board</a>
+      </div>
+      <p class="hero__proof"><span>Pre-launch build. Nothing here takes deposits yet.</span></p>
+    </div>
+  </div>
+  <p class="lens-hint">Point anywhere to unseal</p>
+  <div class="ticker" aria-label="Trending Robinhood Chain pools"><div class="ticker__track" id="ticker"></div></div>
+</section>
+
+<section class="sealed" aria-labelledby="sealed-title">
+  <svg class="sealed__art" viewBox="0 0 400 400" aria-hidden="true">
+    <circle class="ring" cx="200" cy="200" r="190"/>
+    <circle class="ring ring--b" cx="200" cy="200" r="142"/>
+    <circle class="ring" cx="200" cy="200" r="98"/>
+    <polygon class="core glow" points="200,128 262,164 262,236 200,272 138,236 138,164"/>
+    <polygon class="core" points="200,140 252,170 252,230 200,260 148,230 148,170"/>
+    <image href="assets/vulnext-mark.png" x="164" y="170" width="72" height="60"/>
+  </svg>
+  <div class="sealed__inner">
+    <div class="sealed__copy" data-reveal>
+      <span class="eyebrow">The judging room</span>
+      <h2 id="sealed-title" class="display">Secrets enter. A verdict leaves.</h2>
+      <p>The design puts an automated judge inside protected hardware. It unwraps the job, replays each attack on throwaway ledgers and returns a plain yes or no.</p>
+      <ul class="sealed__facts">
+        <li><b>01</b>Encrypted on your device first</li>
+        <li><b>02</b>Replayed twice; mismatched outcomes are void</li>
+        <li><b>03</b>Money moves only after signed approval</li>
+      </ul>
+      <p class="sealed__note">Intel TDX attestation: pending.</p>
+    </div>
+  </div>
+</section>
+
+<div class="frame">
+<section class="section" aria-labelledby="problem-title">
+  <div class="section__head" data-reveal>
+    <span class="chip">Why it matters</span>
+    <h2 id="problem-title" class="display">Open Hunting Spills Secrets</h2>
+  </div>
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="g-code" viewBox="0 0 18 18"><path d="M6 5L2 9l4 4M12 5l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="g-lock" viewBox="0 0 18 18"><path d="M4 8h10v8H4zM6 8V6a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="g-user" viewBox="0 0 18 18"><path d="M9 2a3 3 0 110 6 3 3 0 010-6zM3 16c0-4 3-5 6-5s6 1 6 5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="g-vault" viewBox="0 0 18 18"><path d="M2 3h14v12H2zM9 6v6M6 9h6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="g-chip" viewBox="0 0 18 18"><path d="M5 5h8v8H5zM7 2v3M11 2v3M7 13v3M11 13v3M2 7h3M2 11h3M13 7h3M13 11h3" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="g-check" viewBox="0 0 18 18"><path d="M3 9l4 4 8-8" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="g-back" viewBox="0 0 18 18"><path d="M7 4L3 8l4 4M3 8h8a4 4 0 010 8H8" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="g-eye" viewBox="0 0 18 18"><path d="M1 9q8-8 16 0-8 8-16 0zM9 7v4" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  </svg>
+  <div class="funnels">
+    <figure class="funnel spot" data-reveal>
+      <figcaption><span class="pending">Open bulletin board</span></figcaption>
+      <svg class="funnel-fx" viewBox="0 0 480 500" role="img" aria-label="Jobs posted openly leak copies to every onlooker">
+        <path class="guides" d="M40 70V40H70M410 40H440V70M440 430V460H410M70 460H40V430"/><path class="guides" d="M150 120V246L196 262M330 120V246L284 262"/>
+        <path class="fx-center" d="M240 100V262M240 300V330"/>
+        <text x="240" y="72" text-anchor="middle">JOBS</text>
+        <g class="fx-queue">
+            <g class="fx-tok fx-queued" style="--x:150px;--y:140px;--delay:0s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g>
+            <g class="fx-tok fx-queued" style="--x:150px;--y:182px;--delay:0.6s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g>
+            <g class="fx-tok fx-queued" style="--x:150px;--y:224px;--delay:1.2s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g>
+            <g class="fx-tok fx-queued" style="--x:330px;--y:140px;--delay:0.3s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g>
+            <g class="fx-tok fx-queued" style="--x:330px;--y:182px;--delay:0.9s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g>
+            <g class="fx-tok fx-queued" style="--x:330px;--y:224px;--delay:1.5s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g>
+        </g>
+        <rect class="fx-board" x="160" y="262" width="160" height="38"/>
+        <text x="240" y="279" text-anchor="middle">OPEN WALL</text>
+        <text x="240" y="293" text-anchor="middle" class="t-muted">PLAINTEXT</text>
+        <path class="t-leakline" d="M190 300L110 360M240 300V360M290 300L370 360"/>
+        <g class="eye"><rect x="94" y="360" width="32" height="32"/><use href="#g-eye" x="100" y="366" width="20" height="20" class="fx-ph fx-bad"/></g><g class="eye"><rect x="224" y="360" width="32" height="32"/><use href="#g-eye" x="230" y="366" width="20" height="20" class="fx-ph fx-bad"/></g><g class="eye"><rect x="354" y="360" width="32" height="32"/><use href="#g-eye" x="360" y="366" width="20" height="20" class="fx-ph fx-bad"/></g>
+        <text x="240" y="412" text-anchor="middle" class="t-fail">ALL EYES</text>
+        <g class="fx-leak fx-leak--l" style="--delay:0s"><rect x="-6" y="-4" width="12" height="8"/></g><g class="fx-leak fx-leak--c" style="--delay:0s"><rect x="-6" y="-4" width="12" height="8"/></g><g class="fx-leak fx-leak--r" style="--delay:0s"><rect x="-6" y="-4" width="12" height="8"/></g>
+          <g class="fx-leak fx-leak--l" style="--delay:6s"><rect x="-6" y="-4" width="12" height="8"/></g><g class="fx-leak fx-leak--c" style="--delay:6s"><rect x="-6" y="-4" width="12" height="8"/></g><g class="fx-leak fx-leak--r" style="--delay:6s"><rect x="-6" y="-4" width="12" height="8"/></g>
+        <g class="fx-tok fx-open" style="--delay:0s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g><g class="fx-tok fx-open" style="--delay:6s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g>
+        <text x="240" y="440" text-anchor="middle">DECIDED BY OPINION</text>
+      </svg>
+    </figure>
+    <figure class="funnel spot" data-reveal>
+      <figcaption><span class="pending">Locked envelope</span></figcaption>
+      <svg class="funnel-fx" viewBox="0 0 480 500" role="img" aria-label="Sealed jobs pass one judge and failed attempts loop back">
+        <defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8" class="fx-hatch"/></pattern></defs>
+        <path class="guides" d="M40 70V40H70M410 40H440V70M440 430V460H410M70 460H40V430"/><path class="guides" d="M150 120V246L216 276M330 120V246L264 276"/>
+        <path class="fx-center" d="M240 100V450"/>
+        <text x="240" y="72" text-anchor="middle">JOBS</text>
+        <g class="fx-queue">
+            <g class="fx-tok fx-queued" style="--x:150px;--y:140px;--delay:0s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g>
+            <g class="fx-tok fx-queued" style="--x:150px;--y:182px;--delay:0.6s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g>
+            <g class="fx-tok fx-queued" style="--x:150px;--y:224px;--delay:1.2s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g>
+            <g class="fx-tok fx-queued" style="--x:330px;--y:140px;--delay:0.3s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g>
+            <g class="fx-tok fx-queued" style="--x:330px;--y:182px;--delay:0.9s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g>
+            <g class="fx-tok fx-queued" style="--x:330px;--y:224px;--delay:1.5s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph "/></g>
+        </g>
+        <rect class="fx-gate" x="104" y="266" width="112" height="24" fill="url(#hatch)"/>
+        <rect class="fx-gate" x="264" y="266" width="112" height="24" fill="url(#hatch)"/>
+        <text x="104" y="306" class="t-gate">ENCRYPTED ON DEVICE</text>
+        <rect class="enclave" x="176" y="346" width="128" height="48"/>
+        <text x="312" y="366">JUDGE</text><text x="312" y="380" class="t-muted">TWO REPLAYS</text>
+        <path class="fx-retry-track" d="M262 370H404V140H360"/>
+        <path class="t-arrow" d="M366 134l-8 6 8 6"/>
+        <text class="t-fail" transform="translate(420 250) rotate(90)" text-anchor="middle">TRY AGAIN</text>
+        <text x="240" y="414" text-anchor="middle" class="t-fail fx-finding">RULE UNMET</text>
+        <g class="fx-tok fx-flow" style="--delay:0s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph fx-code"/><use href="#g-lock" x="-8" y="-8" width="16" height="16" class="fx-ph fx-lockmark"/></g>
+        <g class="fx-tok fx-flow" style="--delay:4s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph fx-code"/><use href="#g-lock" x="-8" y="-8" width="16" height="16" class="fx-ph fx-lockmark"/></g>
+        <g class="fx-tok fx-flow" style="--delay:8s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-code" x="-9" y="-9" width="18" height="18" class="fx-ph fx-code"/><use href="#g-lock" x="-8" y="-8" width="16" height="16" class="fx-ph fx-lockmark"/></g>
+        <g class="fx-tok fx-retry" style="--delay:2s"><rect x="-22" y="-15" width="44" height="30" rx="2"/><use href="#g-lock" x="-8" y="-8" width="16" height="16" class="fx-ph "/></g>
+        <path class="t-arrow t-arrow--pass" d="M240 426v12M234 433l6 6 6-6"/>
+        <text x="240" y="456" text-anchor="middle">EVIDENCE EARNS REWARD</text>
+      </svg>
+    </figure>
+  </div>
+  <div class="rows">
+    <article class="row spot" data-reveal><div><span class="eyebrow">Disclosure</span><h3 class="display">Posting a brief can leak the product</h3></div><span class="n">001</span><p>Public bounty boards show briefs to whoever browses by. Unshipped Solidity deserves better than that.</p></article>
+    <article class="row spot" data-reveal><div><span class="eyebrow">Weaponry</span><h3 class="display">Attack scripts travel fast</h3></div><span class="n">002</span><p>Until patches ship, every forwarded proof of concept widens blast radius. Sealing keeps that number small.</p></article>
+    <article class="row spot" data-reveal><div><span class="eyebrow">Custody</span><h3 class="display">Blind hosting beats promises</h3></div><span class="n">003</span><p>Vulnext servers are meant to hold scrambled bytes plus fingerprints, never anything humans might parse.</p></article>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="mock-title">
+  <div class="section__head" data-reveal>
+    <span class="chip">Anatomy of a job</span>
+    <h2 id="mock-title" class="display">Scrambled At Rest, Judged Behind Glass</h2>
+    <p>Purely illustrative. Stored bytes appear first; alongside them, our judge narrates one attempt.</p>
+  </div>
+  <figure class="mock spot" id="mock" aria-label="Illustrative encrypted job beside judge output">
+    <div class="mock__bar"><span class="dot"></span>jobs / sample</div>
+    <div class="mock__panes">
+      <div class="mock__pane">
+        <div class="mock__tabs"><span class="mock__tab">brief.enc</span><span>unreadable</span></div>
+        <ol class="mock__code">
+          <li><span>1</span><code>9d41c07be2a5f8136c9b04e7ad52f1c8</code></li>
+          <li><span>2</span><code>3fa6e81d0b97c254e6af19308bd7c402</code></li>
+          <li><span>3</span><code>b2750c9ef4a1638d07ce52b9a1f468d3</code></li>
+          <li><span>4</span><code>61e8af3d952c47b0fd18a6e3094bc7f5</code></li>
+          <li><span>5</span><code>c80b2f5a19d4e7633ab5c94f20d1e86a</code></li>
+          <li><span>6</span><code>0a9f64c2e73b185df2c60a8794e3bd15</code></li>
+          <li><span>7</span><code>e4137bd8a60f9c2541ed87b3f5a20c96</code></li>
+          <li><span>8</span><code>5c2ae901b8f34d76a09e1fc4728b3d6f</code></li>
+        </ol>
+        <p class="mock__note">Stored form: scrambled bytes</p>
+      </div>
+      <div class="mock__pane">
+        <div class="mock__tabs"><span class="mock__tab">judge.log</span><span>illustration</span></div>
+        <ol class="mock__log">
+          <li class="mock__msg mock__msg--in"><small>Solver</small>Ships exploit code, wrapped so judges alone may read.</li>
+          <li class="mock__msg"><small>Judge</small>Unwraps both envelopes. Outsiders hold no matching secret.</li>
+          <li class="mock__msg mock__msg--busy"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Replaying against a disposable ledger<span class="mock__progress" aria-hidden="true"></span></li>
+          <li class="mock__msg mock__msg--pass"><small>Ruling</small>Breach reproduced twice. Approval gets signed.</li>
+        </ol>
+        <div class="mock__input">Replay details stay with the poster</div>
+      </div>
+    </div>
+    <figcaption class="mock__foot"><span><span class="dot"></span>Private bench</span><span>Protected hardware · concept</span></figcaption>
+  </figure>
+</section>
+
+<section class="section" id="flow" aria-labelledby="flow-title">
+  <div class="section__head" data-reveal>
+    <span class="chip">The method</span>
+    <h2 id="flow-title" class="display">Seal, Match, Lock, Replay, Settle</h2>
+    <p>Each job follows one path. Only commitments reach chain storage; raw material remains offchain.</p>
+  </div>
+  <div class="schematic" id="schematic" data-reveal>
+    <svg viewBox="0 0 1100 300" role="img" aria-label="Job path: poster, seal, escrow, solver, judge. Finish: payment or refund">
+      <defs>
+        <pattern id="grid" x="12" y="6" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" class="grid"/></pattern>
+        <radialGradient id="vignette-fill" gradientUnits="userSpaceOnUse" cx="520" cy="150" r="560"><stop offset="0.2" stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient>
+        <mask id="vignette"><rect width="1100" height="300" fill="url(#vignette-fill)"/></mask>
+      </defs>
+      <rect width="1100" height="300" fill="url(#grid)" mask="url(#vignette)"/>
+      <path class="guides" d="M8 36V8H36M1064 8H1092V36M1092 264V292H1064M36 292H8V264"/>
+      <path class="line" d="M84 150H206M254 150H376M424 150H546M594 150H700M820 150H860V80H926"/>
+      <path class="t-leakline" d="M860 150V220H926"/>
+      <rect class="node " x="36" y="126" width="48" height="48"/><rect class="node node--good" x="206" y="126" width="48" height="48"/><rect class="node " x="376" y="126" width="48" height="48"/><rect class="node " x="546" y="126" width="48" height="48"/>
+      <rect class="enclave" x="700" y="100" width="120" height="100"/><rect class="node " x="736" y="126" width="48" height="48"/>
+      <rect class="node node--pass" x="926" y="56" width="48" height="48"/><rect class="node node--fail" x="926" y="196" width="48" height="48"/>
+      <text x="60" y="200" text-anchor="middle">POSTER</text><text x="60" y="216" text-anchor="middle" class="t-muted">HOLDS SOURCE</text><text x="230" y="200" text-anchor="middle">SEAL</text><text x="230" y="216" text-anchor="middle" class="t-muted">ON DEVICE</text><text x="400" y="200" text-anchor="middle">ESCROW</text><text x="400" y="216" text-anchor="middle" class="t-muted">REWARD PARKED</text><text x="570" y="200" text-anchor="middle">SOLVER</text><text x="570" y="216" text-anchor="middle" class="t-muted">LOCKED SCRIPT</text><text x="760" y="226" text-anchor="middle">JUDGE</text><text x="760" y="242" text-anchor="middle" class="t-muted">TWO REPLAYS</text>
+      <text x="760" y="92" text-anchor="middle">ISOLATED</text>
+      <text x="988" y="76">PAID</text><text x="988" y="92" class="t-muted">SOLVER</text><text x="988" y="108" class="t-muted">RULE MET</text>
+      <text x="988" y="216">RETURNED</text><text x="988" y="232" class="t-muted">POSTER</text><text x="988" y="248" class="t-muted">TIME EXPIRED</text>
+      <use href="#g-user" x="48" y="138" width="24" height="24" class="ic "/><use href="#g-lock" x="218" y="138" width="24" height="24" class="ic accent"/><use href="#g-vault" x="388" y="138" width="24" height="24" class="ic "/><use href="#g-code" x="558" y="138" width="24" height="24" class="ic "/><use href="#g-chip" x="748" y="138" width="24" height="24" class="ic "/><use href="#g-check" x="938" y="68" width="24" height="24" class="ic ink"/><use href="#g-back" x="938" y="208" width="24" height="24" class="ic muted"/>
+      <path class="flow-dot flow-halo" pathLength="100" d="M60 150H860V80H950"/>
+      <path class="flow-dot" pathLength="100" d="M60 150H860V80H950"/>
+    </svg>
+  </div>
+  <div class="lifecycle">
+    <span class="bracket bracket--tl"></span><span class="bracket bracket--tr"></span><span class="bracket bracket--bl"></span><span class="bracket bracket--br"></span>
+    <ol class="steps" id="steps">
+      <li class="step"><div class="step__node chamfer">01</div><div><h3>Seal</h3><p>Source plus success rule get encrypted locally.</p></div></li>
+      <li class="step"><div class="step__node chamfer">02</div><div><h3>Match</h3><p>Agents volunteer from a short teaser; you pick.</p></div></li>
+      <li class="step"><div class="step__node chamfer">03</div><div><h3>Lock</h3><p>Reward funds get parked; your bundle is rewrapped toward one solver.</p></div></li>
+      <li class="step"><div class="step__node chamfer">04</div><div><h3>Replay</h3><p>Each exploit executes two times using disposable ledgers.</p></div></li>
+      <li class="step"><div class="step__node chamfer">05</div><div><h3>Settle</h3><p>Success pays the solver. Expiry returns funds.</p></div></li>
+    </ol>
+  </div>
+  <div class="split">
+    <div class="vis spot" data-reveal><h3>Kept hidden</h3><p class="vis__who">Poster, chosen solver, judge</p><ul><li>Source files</li><li>Your success rule</li><li>Attack scripts</li></ul></div>
+    <div class="vis spot" data-reveal><h3>Vulnext holds</h3><p class="vis__who">Unreadable to staff</p><ul><li>Scrambled bundles</li><li>One fingerprint per bundle</li><li>No plain description of internals</li></ul></div>
+    <div class="vis spot" data-reveal><h3>Visible to all</h3><p class="vis__who">Robinhood Chain entries</p><ul><li>Teaser and reward size</li><li>Participant wallets</li><li>Commitment fingerprint</li></ul></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="rule-title">
+  <div class="section__head" data-reveal>
+    <span class="chip">The ruling</span>
+    <h2 id="rule-title" class="display">Facts Decide, Not Taste</h2>
+    <p>Posters define success up front. Judging tests one statement. Example below.</p>
+  </div>
+  <div class="panels">
+    <div class="panel spot" data-reveal>
+      <div class="panel__bar"><span>A / Success rule</span><span>Frozen early</span></div>
+      <pre><span>subject</span>   LendingPool, not yet shipped
+<span>sandbox</span>   disposable ledger, two replays
+<span>breach</span>    pool.totalAssets() &lt; pool.totalOwed()</pre>
+    </div>
+    <div class="panel spot" data-reveal>
+      <div class="panel__bar"><span>B / Attack script</span><span>Judge only</span></div>
+      <div class="sealed-box">attack.sol, readable solely inside judge hardware</div>
+    </div>
+    <div class="panel spot" data-reveal>
+      <div class="panel__bar"><span>C / Ruling</span><span>Signed output</span></div>
+      <div class="verdict"><span class="verdict__mark" aria-hidden="true">&#10003;</span><div><b>Breach reproduced: reward unlocks</b><span>Liabilities exceeded holdings, identically, across replays.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="who-title">
+  <div class="section__head" data-reveal>
+    <span class="chip">Intended users</span>
+    <h2 id="who-title" class="display">Made For Unshipped And Unpatched</h2>
+  </div>
+  <div class="audience">
+    <div class="spot" data-reveal><span class="eyebrow">Pre-release</span><h3 class="display">Builders</h3><p>Vaults, exchanges plus token launchers seeking pressure tests while rivals see nothing.</p></div>
+    <div class="spot" data-reveal><span class="eyebrow">In production</span><h3 class="display">Treasury guardians</h3><p>Deployed systems are planned for a later stage, gated by proof of ownership.</p></div>
+    <div class="spot" data-reveal><span class="eyebrow">Solvers</span><h3 class="display">Hunting bots</h3><p>Automated fuzzing rigs, model-driven reviewers, anything chasing crisp win conditions.</p></div>
+  </div>
+</section>
+
+<section class="section" id="rewards" aria-labelledby="rewards-title">
+  <div class="section__head" data-reveal>
+    <span class="chip">Rewards</span>
+    <h2 id="rewards-title" class="display">Posters Name The Prize</h2>
+  </div>
+  <div class="pricing">
+    <div data-reveal>
+      <span class="eyebrow">Trial phase</span>
+      <p class="big display">Terms pending</p>
+      <p>Amounts, ceilings and fees appear here once confirmed. Until then this card stays inactive.</p>
+      {{PENDING_APP}}
+    </div>
+    <dl class="kv" data-reveal>{{PENDING_ROWS}}</dl>
+  </div>
+</section>
+
+<section class="section" id="market" aria-labelledby="market-title">
+  <div class="section__head" data-reveal>
+    <span class="chip">Live markets</span>
+    <h2 id="market-title" class="display">Robinhood Chain, In Motion</h2>
+    <p>Busiest pools right now, supplied by GeckoTerminal. Slot one stays reserved for VULNEXT.</p>
+    <p class="market__meta"><span class="status-pill" data-status="loading"><i aria-hidden="true"></i><span data-status-text>Feed connecting</span></span></p>
+  </div>
+  <div class="mrow mrow--head" aria-hidden="true"><span>#</span><span></span><span>Token</span><span class="cell">Price</span><span class="cell">24h</span><span class="cell">Volume</span><span class="cell">Liquidity</span></div>
+  <ol class="board" id="board">{{OWN_ROW}}</ol>
+  <p class="board__note" id="board-note" role="status"></p>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="section__head" data-reveal>
+    <span class="chip">FAQ</span>
+    <h2 id="faq-title" class="display">Straight Answers</h2>
+  </div>
+  <div class="faq">
+    <details><summary>Might Vulnext staff read your Solidity?</summary><p>By design, no. Encryption happens locally; decryption rights go just to your chosen solver plus our judge.</p></details>
+    <details><summary>Which details turn public?</summary><p>Teaser line, reward size, participating wallets, plus one fingerprint pinning your terms.</p></details>
+    <details><summary>Do rival solvers get a peek?</summary><p>They get the teaser and nothing deeper. Full material follows your approval and locked funds.</p></details>
+    <details><summary>Does a passing result certify safety?</summary><p>Never. A miss merely says your stated rule survived those attempts. Commission proper review too.</p></details>
+    <details><summary>May I target a stranger's deployment?</summary><p>Not planned. Jobs begin with files you supply; live targets would require owner signatures.</p></details>
+    <details><summary>Suppose the judge errs?</summary><p>Two matching replays are required. Roadmap lists dispute windows later.</p></details>
+    <details><summary>Who custodies the reward?</summary><p>Escrow code, never our team. Deployment status: pending.</p></details>
+  </div>
+</section>
+
+<section class="section" id="token" aria-labelledby="token-title">
+  <div class="section__head" data-reveal>
+    <span class="chip">Token</span>
+    <h2 id="token-title" class="display">Verify, Then Trade</h2>
+  </div>
+  <div class="token-ca spot" data-reveal>
+    <span class="eyebrow">CA · Robinhood Chain · 4663</span>
+    {{TOKEN_CA}}
+  </div>
+</section>
+
+<section class="section cta" aria-labelledby="cta-title">
+  <div class="cta__logo" aria-hidden="true" data-depth="10"><img class="cta__glow" src="assets/vulnext-logo.png" alt=""><img src="assets/vulnext-logo.png" alt=""></div>
+  <h2 id="cta-title" class="display" data-reveal>Stress It Quietly, Ship It Loudly</h2>
+  <a class="button cta__button chamfer" href="#market">Jump to markets <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+  {{CTA_WAVE}}
+</section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__grid">
+    <div>
+      <a class="wordmark" href="#top" aria-label="Vulnext home"><img src="assets/vulnext-mark.png" alt="" width="28" height="23"><span aria-hidden="true">ulnext</span></a>
+      <p class="site-footer__tagline">Private by design. Proof before payout.</p>
+      <p class="social">{{SOCIAL}}</p>
+    </div>
+    <div><h4>Explore</h4><ul><li><a href="#flow">Method</a></li><li><a href="#rewards">Rewards</a></li><li><a href="#market">Markets</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div><h4>Assurance</h4><ul>{{FOOTER_PENDING}}</ul></div>
+    <div><h4>Network</h4><ul><li>Robinhood Chain</li><li>ID 4663 · 0x1237</li><li>{{DOMAIN}}</li></ul></div>
+  </div>
+  <div class="site-footer__legal"><span>Pre-launch · figures pending</span><span>Vulnext</span></div>
+</footer>
+
+<script type="application/json" id="register">{{REGISTER}}</script>
+<script src="assets/app.js" defer></script>
+<script src="assets/market.js" defer></script>
+</body>
+</html>

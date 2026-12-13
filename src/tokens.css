@@ -1,0 +1,21 @@
+/* PALETTE PROVENANCE. The only file allowed to hold colour literals.
+   Every value was read from pixels of a supplied asset (mean of a dominant cluster or luminance band).
+     A = brand/LOGO VULNEXT PNG.png       (2000x2000, colourtype 6, fully opaque, dark gradient)
+     B = brand/LOGO VULNEXT PNG...png     (2000x2000, colourtype 6, white mark on alpha-0 pure black)
+     C = reference/SAMPUL VULNEXT JPG     (1500x500 cover lockup)
+     D = reference/VULNEXT 1..6           (1600x900 banners) */
+:root {
+  --c-void: #030403;        /* A dominant, 22.0% */
+  --c-footer: #040b0c;      /* D dominant, 11.6% */
+  --c-deep: #0e1313;        /* A dominant, 12.2% */
+  --c-base: #19211f;        /* C luminance band 0, 95.6% */
+  --c-panel: #152322;       /* D dominant, 6.6% */
+  --c-panel-2: #223231;     /* D luminance band 1 */
+  --c-line: #3f504f;        /* D luminance band 2 */
+  --c-dim: #617371;         /* D luminance band 3 */
+  --c-muted: #839493;       /* D luminance band 4 */
+  --color-accent: #a5b2b2;  /* D luminance band 5, rim light of the stone mark */
+  --c-text: #cbd1d2;        /* D luminance band 6 */
+  --c-strong: #f3f7f8;      /* D luminance band 7 */
+  --c-mark: #fdfdfd;        /* B dominant, 99.6% */
+}

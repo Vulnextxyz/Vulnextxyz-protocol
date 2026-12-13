@@ -1,0 +1,20 @@
+{
+  "comment": "One record per external fact. state: stated | absent | unconfirmed. Only stated records may carry value or url. Dates live here as data and are never rendered.",
+  "records": {
+    "brand_name": { "state": "stated", "label": "Project name", "value": "Vulnext", "source": "client statement", "recorded": "2026-12-13" },
+    "domain": { "state": "stated", "label": "Domain", "value": "vulnext.xyz", "url": "https://vulnext.xyz", "source": "client statement", "recorded": "2026-12-13" },
+    "chain": { "state": "stated", "label": "Network", "value": { "name": "Robinhood Chain", "chainIdHex": "0x1237", "chainId": 4663, "rpc": "https://rpc.mainnet.chain.robinhood.com" }, "source": "client statement", "scope": "batch-level", "recorded": "2026-12-13" },
+    "ca": { "state": "absent", "label": "CA", "recorded": "2026-12-13" },
+    "x": { "state": "absent", "label": "X", "recorded": "2026-12-13" },
+    "github": { "state": "absent", "label": "GitHub", "recorded": "2026-12-13" },
+    "market_source": { "state": "stated", "label": "Market source", "value": "GeckoTerminal", "url": "https://api.geckoterminal.com/api/v2", "source": "client statement", "recorded": "2026-12-13" },
+    "app": { "state": "absent", "label": "Application", "recorded": "2026-12-13" },
+    "explorer": { "state": "absent", "label": "Block explorer", "recorded": "2026-12-13" },
+    "attestation": { "state": "unconfirmed", "label": "Enclave attestation", "recorded": "2026-12-13" },
+    "escrow": { "state": "unconfirmed", "label": "Escrow deployment", "recorded": "2026-12-13" },
+    "bounty_cap": { "state": "unconfirmed", "label": "Trial reward ceiling", "recorded": "2026-12-13" },
+    "fees": { "state": "absent", "label": "Fee schedule", "recorded": "2026-12-13" },
+    "audit": { "state": "absent", "label": "External audit", "recorded": "2026-12-13" },
+    "tokenomics": { "state": "absent", "label": "Token allocation", "recorded": "2026-12-13" }
+  }
+}
